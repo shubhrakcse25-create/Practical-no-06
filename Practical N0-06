@@ -1,0 +1,78 @@
+<html>
+<head>
+<title>PAN Card Service Online Application Form</title>
+</head>
+
+<body bgcolor="pink">
+
+<h2 align="center">PAN Card Service Online Application Form</h2>
+
+<form>
+
+<fieldset>
+<legend>Personal Details</legend>
+
+Full Name:
+<input type="text" placeholder="Full Name">
+
+Father's Name:
+<input type="text" placeholder=" Father Name">
+
+Date of Birth:
+<input type="text" placeholder="D.O.B">
+<br><br>
+
+Gender:
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female
+<input type="radio" name="gender"> Other
+
+</fieldset>
+
+<br>
+
+<fieldset>
+<legend>Contact Details</legend>
+
+Email:
+<input type="email" placeholder="Email"><br><br>
+
+Mobile Number:
+<input type="text" placeholder="+91"><br><br>
+
+Address:
+<input type="text" placeholder="Address"><br><br>
+
+State:
+<select name="state">
+<option>Maharashtra</option>
+<option>Gujarat</option>
+<option>Karnataka</option>
+<option>Tamil Nadu</option>
+<option>Delhi</option>
+</select>
+
+</fieldset>
+
+<br>
+
+<fieldset>
+<legend>Application Details</legend>
+
+Application Type:
+<select>
+<option>New PAN Card</option>
+<option>PAN Card Correction</option>
+<option>Reprint PAN Card</option>
+</select>
+
+<br><br>
+
+Documents Submitted:<br>
+<input type="checkbox"> Aadhaar Card<br>
+<input type="checkbox"> Voter ID
+<br>
+<input type="Submit"value="Register">
+<input type="Reset"value="clear">
+</body>
+</html>
